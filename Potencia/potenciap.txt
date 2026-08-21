@@ -1,0 +1,6 @@
+Inicio  
+    Leer base
+    Leer exponente
+    Resultado <- Math.pow (base, exponente)
+    Escribir resultado
+Fin

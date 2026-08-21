@@ -1,0 +1,5 @@
+Inicio 
+    Leer redio
+    perimetro <- 2 * Math.Pi * radio
+    Escribir perimetro
+Fin

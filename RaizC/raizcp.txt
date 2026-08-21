@@ -1,0 +1,5 @@
+Inicio
+    Leer numero
+    Resultado <- Math.sqrt (numero)
+    Escribir resultado
+Fin 

@@ -1,0 +1,4 @@
+1.Solicitar al usuario la base
+2. solicitar al usuario el exponente n
+3. elevar la base a la potencia utilizando la funcion correspondiente
+4. Mostrar el resultado

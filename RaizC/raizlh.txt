@@ -1,0 +1,3 @@
+1. Solicitar al usuario el numero al que se le desea obtener la raiz
+2. aplicar la funcion de raiz cuadrada sobre ese numero
+3. mostrar resultado
